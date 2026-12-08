@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 200" width="470" height="200">
+  <defs>
+    <linearGradient id="navy" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14376b"/><stop offset="1" stop-color="#0a1a3a"/></linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd54a"/><stop offset="1" stop-color="#f59e0b"/></linearGradient>
+  </defs>
+  <g transform="translate(6,2) scale(0.3) translate(-320,-120)">
+    <polygon points="600,120 880,280 880,600 600,760 320,600 320,280" fill="url(#navy)"/>
+    <polygon points="600,150 854,295 854,585 600,730 346,585 346,295" fill="none" stroke="#5fa8ff" stroke-width="6" opacity="0.85"/>
+    <text x="600" y="625" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="250" fill="#ffffff" letter-spacing="-6">BE</text>
+    <polygon points="625,195 556,335 604,335 578,435 662,300 614,300" fill="url(#amber)" stroke="#0a1a3a" stroke-width="10" stroke-linejoin="round"/>
+  </g>
+  <text x="196" y="62" font-family="Poppins" font-weight="400" font-size="24" fill="#f59e0b" letter-spacing="9">MADE BY</text>
+  <text x="196" y="112" font-family="Poppins" font-weight="700" font-size="44" fill="#0f2a56" letter-spacing="2">BEHROUZ</text>
+  <text x="196" y="160" font-family="Poppins" font-weight="700" font-size="44" fill="#0f2a56" letter-spacing="2">EBRAHIMI</text>
+  <line x1="198" y1="176" x2="440" y2="176" stroke="#f59e0b" stroke-width="4" stroke-linecap="round"/>
+</svg>
