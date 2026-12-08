@@ -1,0 +1,22 @@
+name: build-exe
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build DWG2PDF.exe
+        shell: cmd
+        run: |
+          mkdir out
+          "%WINDIR%\Microsoft.NET\Framework64\v4.0.30319\csc.exe" /nologo /target:winexe /optimize+ /codepage:65001 /out:out\DWG2PDF.exe /r:System.dll /r:System.Core.dll /r:System.Drawing.dll /r:System.Windows.Forms.dll /win32icon:app.ico /resource:logo.png,logo.png /resource:Plugin.cs,Plugin.cs /resource:DWG2PDF_BATCH_NonDestructive_v10.lsp,v10.lsp /resource:p2p_launcher_support.lsp,support.lsp Program.cs Fast.cs Cover.cs
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: DWG2PDF
+          path: out/DWG2PDF.exe
